@@ -45,14 +45,6 @@ olá! eu sou a **alice**, mas meus amigos me chamam de **cedori** `( ˘ ³˘)♥
 
 ---
 
-### ꒰ა ♡ ໒꒱ estatísticas no github
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=celi6742&show_icons=true&theme=pastel&bg_color=FFF5F7&title_color=D87A96&icon_color=FFB6C1&text_color=8B5A6B&border_color=FFD1DC&hide_border=false"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=celi6742&layout=compact&theme=pastel&bg_color=FFF5F7&title_color=D87A96&text_color=8B5A6B&border_color=FFD1DC&hide_border=false"/>
-</div>
-
----
 
 ### ꒰ა ♡ ໒꒱ vamos conversar?
 
