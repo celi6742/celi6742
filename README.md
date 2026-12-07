@@ -27,7 +27,6 @@ olá! eu sou a **alice**, mas meus amigos me chamam de **cedori** `( ˘ ³˘)♥
 * **atualmente:** cursando o ensino médio integrado ao técnico em programação.
 * **foco:** expandir meus conhecimentos na área tech, praticar lógica e construir meus primeiros projetos com calma e carinho `( ง •̀_•́ )ง`
 * **nos bastidores:** quando não estou tentando centralizar uma `div` ou resolvendo bugs em java, estou na cozinha assando um bolo bem fofinho `( っ*´∀｀*)っ`
-* **vibe:** aprendendo um pouquinho todos os dias, sempre com estética minimalista e tons pastel.
 
 ---
 
